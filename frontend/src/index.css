@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+body { @apply bg-slate-50 text-slate-900; }
+.champ { @apply w-full rounded-md border border-slate-300 bg-white px-3 py-2; }
+.btn { @apply cursor-pointer rounded-md bg-teal-700 px-4 py-2 font-medium text-white hover:bg-teal-800 disabled:opacity-50; }
+.btn-2 { @apply cursor-pointer rounded-md border border-slate-300 bg-white px-4 py-2 hover:bg-slate-100; }
